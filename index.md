@@ -7,6 +7,8 @@ layout: default
 > _I like to think about the broad systems in the world and how they shape everything at different scales. That has taken me through research and coordination in urban living labs on circularity, project management in corporate real estate, housing research for publications and exhibitions, and design studios in Paris and Mexico City. Along the way, I've explored housing, tourism, mobility, and burial infrastructure._ 
 
 > _The work I've done sits in three places: [diagnosing systems](page21.md), [designing collective processes](page22.md), and the [design methods](page23.md) that shape how I approach my work._
+>
+> [<img src="assets/img/Portrait.jpeg" alt="Alt Text" width="200" height="300">](https://www.linkedin.com/in/juan-jose-corona/)) 
 
 ##### Reach out through [Linkedin](https://www.linkedin.com/in/juan-jose-corona/) or, if you want to learn about one of my passions, click [here](https://www.instagram.com/jjclucio). I am also an amateur worm composter 👨‍🌾🪱🌱.
 
