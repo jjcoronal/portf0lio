@@ -4,7 +4,8 @@ layout: default
 
 ## About me
 
-> _I’m curious about the systems that shape our world and how they operate across different scales. **I make sense of complexity and design strategies, tools, and processes that enable people to act on it.**_
+> _I’m curious about the systems that shape our world and how they operate across different scales._
+> _**I make sense of complexity and design strategies, tools, and processes that enable people to act on it.**_
 
 >_This curiosity has taken me through research and coordination in urban living labs focused on circularity, project management in corporate real estate, housing research for publications and exhibitions, and architectural design studios in Paris and Mexico City._
 
