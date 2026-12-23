@@ -4,7 +4,9 @@ layout: default
 
 ## About me
 
-> _I like to think about the broad systems in the world and how they shape everything at different scales. That has taken me through research and coordination in urban living labs on circularity, project management in corporate real estate, housing research for publications and exhibitions, and design studios in Paris and Mexico City._ 
+> _I’m curious about the systems that shape our world and how they operate across different scales. **I make sense of complexity and design strategies, tools, and processes that enable people to act on it.**_
+
+>_This curiosity has taken me through research and coordination in urban living labs focused on circularity, project management in corporate real estate, housing research for publications and exhibitions, and architectural design studios in Paris and Mexico City._
 
 > _The work I've done sits in three places: [diagnosing systems](page21.md), [designing collective processes](page22.md), and the [design methods](page23.md) that shape how I approach my work._
 >
