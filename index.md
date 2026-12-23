@@ -17,25 +17,25 @@ layout: default
 
 ---
 
-# [Systems mapping](page21.md)
+# [Systems research & strategy](page21.md)
 Projects where I diagnosed how a complex system works, identified patterns and constraints, and translated findings into visuals that enable decision-making and alignment.
 
 > <iframe src="https://embed.kumu.io/c8831c515a7c4d2023fd3150483cdd0e" width="300" height="200" frameborder="0"></iframe>
 
 
-# [Facilitation & engagement](page22.md) 
+# [Participatory design & facilitation](page22.md) 
 Projects where processes and experiences brought diverse stakeholders together to develop shared understanding and co-create.
 
 > [<img src="assets/img/thesis/TT4index2.jpeg" alt="Alt Text" width="300" height="200">](page22.md)
 
 
-# [Prototyping as research](page23.md)
+# [Experimental design & prototyping](page23.md)
 Projects that treat iteration as a research method, privileging accidents, curiosity, and testing.
 
 > [<img src="assets/img/page16/42.gif" width="300" height="200" />](page23.md)
 
 
-# [Other](page24.md)
+# [Creative practice & professional experience](page24.md)
 Unclassified work that shaped my approach. Student organizing, professional experience in commercial design, hands-on community construction sprints, and art for the sake of it.
 
 > [<img src="assets/img/constructlab/40.jpg" alt="Alt Text" width="320" height="240">](page24.md)
