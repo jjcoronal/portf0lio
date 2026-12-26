@@ -1,5 +1,5 @@
 
-# [Prototyping as research](page23.md)
+# [Experimental design & prototyping](page23.md)
 
 ### [Woodworking, digital design, & community engagement](page8.md)
 
