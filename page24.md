@@ -1,4 +1,4 @@
-## [Other](page24.md)
+## [Creative practice & professional experience](page24.md)
 
 _A few things that shaped how I work, but didn't come from a client brief._
 
