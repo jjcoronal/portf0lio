@@ -1,4 +1,4 @@
-# [Facilitation & engagement](page22.md) 
+# [Participatory design & facilitation](page22.md) 
 
 ### [Critical guided walks in Amsterdam's Red Light District](page12.md)
 
