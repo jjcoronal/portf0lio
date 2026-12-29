@@ -4,9 +4,7 @@ layout: default
 
 ## About me
 
-##### Based in the Netherlands 
-##### EU citizen
-##### Eligible to work without visa sponsorship.
+##### Based in the Netherlands | EU citizen
 
 > _**I make sense of complexity and design strategies, tools, and processes that enable people to act on it.**_
 >
