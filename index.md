@@ -29,7 +29,7 @@ Projects where I diagnosed how a complex system works, identified patterns and c
 # [Participatory design & facilitation](page22.md) 
 Projects where processes and experiences brought diverse stakeholders together to develop shared understanding and co-create.
 
-> [<img src="assets/img/thesis/covertest.png" alt="Alt Text" width="300" height="200">](page22.md)
+> [<img src="assets/img/thesis/covertest.png" alt="Alt Text" width="210" height="300">](page22.md)
 
 
 # [Experimental design & prototyping](page23.md)
